@@ -1,8 +1,10 @@
 import React from 'react';
-
+import Header from '../comp/Header'
+import Footer from '../comp/Footer'
 const Css = () => {
   return (
     <div>
+      <Header/>
          <header className="hide-when-mobile">
         <h1>React Course</h1>
 
@@ -94,11 +96,8 @@ const Css = () => {
       <main>
       css page
       </main>
-
-      <footer className="footer">
-        React Course - Level 1 (session 1)
-        <span >🧡</span>
-      </footer>  
+    <Footer/>
+  
     </div>
   );
 }
